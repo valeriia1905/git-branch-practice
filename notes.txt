@@ -1,0 +1,1 @@
+- Note 1: Git branches are lightweight.\n- Note 2: Always use descriptive branch names.

@@ -1,2 +1,6 @@
 - Note 1: Git branches are lightweight.\n- Note 2: Always use descriptive branch names.
+<<<<<<< HEAD
 - Note 3: Always resolve conflicts carefully.
+=======
+-Note 3: Merge conflicts can occur when changes overlap.
+>>>>>>> feature/update-notes
